@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import { usePathname } from "next/navigation";
 import ProductCard from "@/components/product/ProductCard";
 import type { CardProduct } from "@/components/product/ProductCard";
+import { contactInfo } from "@/lib/contact";
 
 export type ShopCategory = { slug: string; name: string; count: number };
 
@@ -212,7 +213,8 @@ export default function ShopClient({
               اعمال فیلترها
             </button>
             <p className="st-filter-note">
-              برای مشاوره انتخاب سایز می‌توانید پیش از خرید از طریق واتساپ یا تلفن با پشتیبانی در ارتباط باشید.
+              برای مشاوره انتخاب سایز می‌توانید پیش از خرید با تلفن پشتیبانی{" "}
+              <span dir="ltr">{contactInfo.phone}</span> در ارتباط باشید.
             </p>
           </form>
         </div>

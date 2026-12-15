@@ -3456,7 +3456,7 @@ export const products: Product[] = [
    "womens-blazers"
   ],
   "shortHtml": "<ul>\n<li>سایزبندی: فری ساز <strong><span style=\"color: #ff0000\">38</span></strong> الی <strong><span style=\"color: #ff0000\">46</span></strong></li>\n<li>قد: <strong><span style=\"color: #ff0000\">72</span> </strong>سانت</li>\n</ul>",
-  "descriptionHtml": "<h4>مانتو پارچه هندی</h4>\n<h4>قد: 72 سانت</h4>\n<h4>فری سایز مناسب سایز 38 الی 46</h4>\n<h4>در 4 طرح جذاب</h4>\n<h4>مناسب برای خانم های شیک پوش و خاص پسند</h4>\n<h4>خرید حضوری در شهر گرگان پاساژ تندیس طبقه 2</h4>",
+  "descriptionHtml": "<h4>مانتو پارچه هندی</h4>\n<h4>قد: 72 سانت</h4>\n<h4>فری سایز مناسب سایز 38 الی 46</h4>\n<h4>در 4 طرح جذاب</h4>\n<h4>مناسب برای خانم های شیک پوش و خاص پسند</h4>\n<h4>خرید حضوری در شهر گرگان، مجتمع تجاری گلستان، طبقه دوم، واحد ۲۱۵</h4>",
   "attributes": [
    {
     "name": "طرح",

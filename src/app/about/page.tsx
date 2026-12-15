@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import PageBanner from "@/components/ui/PageBanner";
 import { homeData } from "@/data/home";
+import { contactInfo } from "@/lib/contact";
 
 export const metadata: Metadata = {
   title: "درباره ELORA GALLERY",
@@ -44,14 +45,7 @@ export default function AboutPage() {
               <Link href="/shop" className="st-btn st-btn-primary">
                 خرید از فروشگاه ELORA GALLERY <span className="st-arrow-glyph">←</span>
               </Link>
-              <a
-                href="https://www.instagram.com/setigallery.ir/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="st-btn st-btn-outline"
-              >
-                صفحه اینستاگرام
-              </a>
+              <span className="st-btn st-btn-outline st-static-pill">صفحه اینستاگرام</span>
             </div>
           </div>
         </div>
@@ -89,29 +83,22 @@ export default function AboutPage() {
           <div className="st-store-strip">
             <div className="st-store-card">
               <strong>آدرس فروشگاه حضوری</strong>
-              <span>گرگان، پاساژ تندیس، طبقه منفی یک (فروشگاه حضوری ELORA GALLERY)</span>
+              <span>{contactInfo.address}</span>
             </div>
             <div className="st-store-card">
               <strong>شماره تماس و پشتیبانی</strong>
-              <span dir="ltr">09120395715 / 01732521638</span>
+              <span dir="ltr">{contactInfo.phone}</span>
             </div>
             <div className="st-store-card">
               <strong>ساعات کاری</strong>
-              <span>همه‌روزه از ساعت ۱۰:۰۰ تا ۲۱:۳۰</span>
+              <span>{contactInfo.hours}</span>
             </div>
           </div>
           <div style={{ marginTop: 24, display: "flex", gap: 10, flexWrap: "wrap" }}>
             <Link href="/contact" className="st-btn st-btn-primary">
               تماس با ما
             </Link>
-            <a
-              href="https://wa.me/989120395715"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="st-btn st-btn-outline"
-            >
-              گفتگو در واتساپ
-            </a>
+            <span className="st-btn st-btn-outline st-static-pill">گفتگو در واتساپ</span>
           </div>
         </div>
       </section>

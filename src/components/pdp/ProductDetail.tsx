@@ -5,6 +5,7 @@ import { useState } from "react";
 import { useStore } from "@/components/store/StoreProvider";
 import { categoryHref } from "@/lib/hooks";
 import { formatPrice } from "@/lib/format";
+import { contactInfo } from "@/lib/contact";
 
 export type DetailProduct = {
   id: number;
@@ -143,10 +144,11 @@ export default function ProductDetail({ product }: { product: DetailProduct }) {
             دسته‌بندی: <Link href={categoryHref(product.categorySlug)}>{product.category}</Link>
           </span>
           <span>کد محصول: ST-{product.id}</span>
-          <span>مشاوره انتخاب سایز پیش از خرید از طریق واتساپ یا تلفن پشتیبانی.</span>
-          <a href="https://wa.me/989120395715" target="_blank" rel="noopener noreferrer">
-            مشاوره سایز در واتساپ ←
-          </a>
+          <span>
+            مشاوره انتخاب سایز پیش از خرید از طریق تلفن پشتیبانی:{" "}
+            <span dir="ltr">{contactInfo.phone}</span>
+          </span>
+          <span className="st-static-link">مشاوره سایز در واتساپ</span>
         </div>
       </div>
     </div>

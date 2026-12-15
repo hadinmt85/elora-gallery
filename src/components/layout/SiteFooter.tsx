@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { homeData } from "@/data/home";
+import { contactInfo } from "@/lib/contact";
 
 const quickLinks = [
   { label: "صفحه اصلی", href: "/" },
@@ -35,10 +36,10 @@ export default function SiteFooter() {
           </Link>
           <p className="st-footer-desc">{footer.desc}</p>
           <div className="st-footer-socials">
-            {footer.socials.map((social) => (
-              <a key={social.label} href={social.link} target="_blank" rel="noopener noreferrer">
-                {social.label}
-              </a>
+            {contactInfo.socials.map((label) => (
+              <span key={label} className="st-footer-pill">
+                {label}
+              </span>
             ))}
           </div>
         </div>
@@ -69,19 +70,19 @@ export default function SiteFooter() {
           <h3>ارتباط با ما و نمادهای اعتماد</h3>
           <ul className="st-footer-contact">
             <li>
-              <strong>مدیریت:</strong> سهیلا تربتی نژاد
+              <strong>مدیریت:</strong> {contactInfo.manager}
             </li>
             <li>
               <strong>شماره تماس:</strong>{" "}
-              <a href="tel:09120395715" dir="ltr">
-                09120395715 / 01732521638
+              <a href={`tel:${contactInfo.phone}`} dir="ltr">
+                {contactInfo.phone}
               </a>
             </li>
             <li>
-              <strong>آدرس:</strong> گرگان، پاساژ تندیس، طبقه منفی یک (فروشگاه حضوری ELORA GALLERY)
+              <strong>آدرس:</strong> {contactInfo.address} (فروشگاه حضوری ELORA GALLERY)
             </li>
             <li>
-              <strong>ساعات کاری:</strong> همه‌روزه از ساعت ۱۰:۰۰ تا ۲۱:۳۰
+              <strong>ساعات کاری:</strong> {contactInfo.hours}
             </li>
           </ul>
 

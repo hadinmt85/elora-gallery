@@ -191,14 +191,7 @@ export default function HomePage() {
               <Link href="/about" className="st-btn st-btn-primary">
                 درباره ELORA GALLERY <span className="st-arrow-glyph">←</span>
               </Link>
-              <a
-                href="https://www.instagram.com/setigallery.ir/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="st-btn st-btn-outline"
-              >
-                صفحه اینستاگرام
-              </a>
+              <span className="st-btn st-btn-outline st-static-pill">صفحه اینستاگرام</span>
             </div>
           </div>
         </div>

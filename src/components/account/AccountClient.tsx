@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { useStore } from "@/components/store/StoreProvider";
 import { isValidMobile, normalizeDigits } from "@/lib/format";
+import { contactInfo } from "@/lib/contact";
 
 export default function AccountClient() {
   const { user, login, logout, cartCount, wishlist } = useStore();
@@ -112,11 +113,11 @@ export default function AccountClient() {
               <div className="st-store-strip" style={{ gridTemplateColumns: "1fr" }}>
                 <div className="st-store-card">
                   <strong>پشتیبانی خرید</strong>
-                  <span dir="ltr">09120395715 / 01732521638</span>
+                  <span dir="ltr">{contactInfo.phone}</span>
                 </div>
                 <div className="st-store-card">
                   <strong>ساعات پاسخ‌گویی</strong>
-                  <span>همه‌روزه از ساعت ۱۰:۰۰ تا ۲۱:۳۰</span>
+                  <span>{contactInfo.hours}</span>
                 </div>
               </div>
             </div>
@@ -209,18 +210,11 @@ export default function AccountClient() {
               </div>
               <div className="st-dash-tile">
                 <strong>مشاوره سایز</strong>
-                <span>دسترسی سریع به پشتیبانی واتساپ و تلفنی</span>
+                <span>دسترسی سریع به پشتیبانی تلفنی و مشاوره سایز</span>
               </div>
             </div>
             <div className="st-mt-24">
-              <a
-                href="https://wa.me/989120395715"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="st-btn st-btn-outline st-w-full"
-              >
-                گفتگو با پشتیبانی در واتساپ
-              </a>
+              <span className="st-btn st-btn-outline st-w-full st-static-pill">گفتگو با پشتیبانی در واتساپ</span>
             </div>
           </div>
         </div>

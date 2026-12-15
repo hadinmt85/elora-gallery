@@ -78,14 +78,7 @@ export default async function BlogPostPage({
             <Link href="/shop" className="st-btn st-btn-primary">
               مشاهده فروشگاه
             </Link>
-            <a
-              href="https://wa.me/989120395715"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="st-btn st-btn-outline"
-            >
-              مشاوره سایز
-            </a>
+            <span className="st-btn st-btn-outline st-static-pill">مشاوره سایز</span>
           </div>
         </div>
       </div>

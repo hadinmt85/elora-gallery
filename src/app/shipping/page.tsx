@@ -3,6 +3,7 @@ import Link from "next/link";
 import PageBanner from "@/components/ui/PageBanner";
 import FaqAccordion from "@/components/home/FaqAccordion";
 import { homeData } from "@/data/home";
+import { contactInfo } from "@/lib/contact";
 
 export const metadata: Metadata = {
   title: "رویه‌های ارسال و شرایط خرید",
@@ -33,7 +34,7 @@ export default function ShippingPage() {
             <ul>
               <li>پست پیشتاز برای اکثر شهرهای کشور</li>
               <li>تیپاکس برای ارسال سریع‌تر و تحویل درب منزل</li>
-              <li>تحویل حضوری در فروشگاه گرگان، پاساژ تندیس، طبقه منفی یک</li>
+              <li>تحویل حضوری در فروشگاه ELORA GALLERY ({contactInfo.address})</li>
             </ul>
             <h2>زمان تحویل</h2>
             <p>
@@ -71,14 +72,7 @@ export default function ShippingPage() {
               <Link href="/contact" className="st-btn st-btn-primary">
                 تماس با ما
               </Link>
-              <a
-                href="https://wa.me/989120395715"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="st-btn st-btn-outline"
-              >
-                واتساپ
-              </a>
+              <span className="st-btn st-btn-outline st-static-pill">واتساپ</span>
             </div>
           </div>
         </div>

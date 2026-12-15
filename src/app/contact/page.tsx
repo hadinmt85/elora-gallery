@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import PageBanner from "@/components/ui/PageBanner";
 import ContactForm from "@/components/contact/ContactForm";
+import { contactInfo } from "@/lib/contact";
 
 export const metadata: Metadata = {
   title: "تماس با فروشگاه پوشاک زنانه ELORA GALLERY",
@@ -24,46 +25,33 @@ export default function ContactPage() {
             <div className="st-contact-items">
               <div className="st-c-item">
                 <strong>مدیریت مجموعه:</strong>
-                <span>سهیلا تربتی نژاد</span>
+                <span>{contactInfo.manager}</span>
               </div>
               <div className="st-c-item">
                 <strong>شماره تماس و پشتیبانی:</strong>
-                <a href="tel:09120395715" dir="ltr">
-                  09120395715 / 01732521638
+                <a href={`tel:${contactInfo.phone}`} dir="ltr">
+                  {contactInfo.phone}
                 </a>
               </div>
               <div className="st-c-item">
                 <strong>آدرس فروشگاه حضوری:</strong>
-                <span>گرگان، پاساژ تندیس، طبقه منفی یک (فروشگاه حضوری ELORA GALLERY)</span>
+                <span>{contactInfo.address}</span>
               </div>
               <div className="st-c-item">
                 <strong>ساعات کاری:</strong>
-                <span>همه‌روزه از ساعت ۱۰:۰۰ تا ۲۱:۳۰</span>
+                <span>{contactInfo.hours}</span>
               </div>
             </div>
-            <div className="st-contact-socials">
-              <a
-                href="https://wa.me/989120395715"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="st-btn st-btn-primary"
-              >
-                گفتگو در واتساپ
-              </a>
-              <a
-                href="https://www.instagram.com/setigallery.ir/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="st-btn st-btn-outline"
-              >
-                اینستاگرام ELORA GALLERY
-              </a>
+            <div className="st-contact-socials" aria-label="شبکه‌های اجتماعی ELORA GALLERY">
+              <span className="st-btn st-btn-primary st-static-pill">گفتگو در واتساپ</span>
+              <span className="st-btn st-btn-outline st-static-pill">اینستاگرام ELORA GALLERY</span>
+              <span className="st-btn st-btn-outline st-static-pill">تلگرام ELORA GALLERY</span>
             </div>
             <div className="st-map-card">
               <span>
                 فروشگاه حضوری ELORA GALLERY
                 <br />
-                گرگان، پاساژ تندیس، طبقه منفی یک
+                {contactInfo.address}
               </span>
             </div>
           </div>

@@ -965,3 +965,29 @@
     bottom: calc(96px + env(safe-area-inset-bottom, 0px));
   }
 }
+
+/* ---------- Contact & static social pills ---------- */
+.st-footer-socials .st-footer-pill {
+  display: inline-block;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  font-size: 0.8rem;
+  color: #ffffff;
+  cursor: default;
+}
+
+.st-static-pill {
+  cursor: default !important;
+}
+
+.st-static-pill:active {
+  transform: none;
+}
+
+.st-static-link {
+  color: var(--st-primary);
+  font-weight: 700;
+  cursor: default;
+}
