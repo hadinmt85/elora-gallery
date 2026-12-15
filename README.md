@@ -1,36 +1,103 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ELORA GALLERY — فروشگاه پوشاک زنانه
 
-## Getting Started
+بازسازی کامل و نقطه‌به‌نقطه‌ی تجربه فروشگاه [setigallery.ir](https://setigallery.ir) با برند
+**ELORA GALLERY**، ساخته‌شده با **Next.js 16 (App Router) + React 19 + TypeScript** و استایل‌های اصلی سایت.
 
-First, run the development server:
+## اجرا
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+# http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+ساخت و اجرای نسخه production:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run build
+npm start
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## صفحات
 
-## Learn More
+| مسیر | توضیح |
+| --- | --- |
+| `/` | صفحه اصلی کامل: هیرو اسلایدر، دسته‌بندی‌ها، تخفیف‌ها، ویترین ۳۶۰ درجه، پرفروش‌ها، ویترین با فیلتر، اعتماد، درباره، نظرات، وبلاگ، سوالات متداول، مارکی برندها |
+| `/shop` | فروشگاه با جستجو، فیلتر دسته/قیمت/تخفیف/موجودی، مرتب‌سازی و صفحه‌بندی |
+| `/category/[slug]` | آرشیو دسته‌بندی (۱۰ دسته اصلی) |
+| `/product/[slug]` | صفحه محصول با گالری، انتخاب رنگ، تعداد، افزودن به سبد و محصولات مشابه |
+| `/cart` | سبد خرید، کد تخفیف، فرم ثبت سفارش |
+| `/account` | ورود/ثبت‌نام نمونه و داشبورد کاربر |
+| `/wishlist` | علاقه‌مندی‌ها |
+| `/track-order` | پیگیری سفارش با شماره پیگیری و موبایل |
+| `/blog` و `/blog/[slug]` | مجله استایل و ۲۳ مقاله واقعی |
+| `/about` | درباره ELORA GALLERY |
+| `/contact` | تماس با ما و فرم پیام |
+| `/faq` | سوالات متداول |
+| `/shipping` | رویه‌های ارسال و شرایط خرید |
+| `/terms` و `/privacy` | قوانین و مقررات، حریم خصوصی |
 
-To learn more about Next.js, take a look at the following resources:
+## نکات فنی
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **داده‌ها:** ۸۵ محصول، ۴۷ دسته و ۲۳ مقاله از API عمومی ووکامرس/وردپرس سایت مرجع استخراج و در
+  `src/data/*.ts` به‌صورت typed ذخیره شده‌اند.
+- **تصاویر و فونت:** همه فایل‌ها محلی هستند (`public/images` و `public/fonts`) و سایت بدون اینترنت هم کامل کار می‌کند.
+  فونت استفاده‌شده **Vazirmatn** است؛ همان فونتی که در لندینگ اصلی با `!important` اعمال می‌شود.
+- **استایل‌ها:** `src/app/seti.css` و `pages.css` برگردان مستقیم CSS اصلی سایت‌اند؛ `extra.css` فقط
+  استایل‌های تکمیلی صفحات سبد خرید، حساب کاربری، پیگیری سفارش و بهینه‌سازی موبایل را اضافه می‌کند.
+- **تعامل:** اسلایدرها، ویترین سه‌بعدی، فیلتر ویترین، جستجوی زنده، آکاردئون، سبد خرید، علاقه‌مندی و
+  ورود نمونه همگی واقعی هستند و در `localStorage` (کلید `seti-store-v1`) ذخیره می‌شوند.
+- **فیلتر موبایل:** در فروشگاه و دسته‌بندی‌ها، پنل فیلتر در موبایل به‌صورت بازشو نمایش داده می‌شود.
+- **کد تخفیف نمونه:** `ELORA10` (۱۰٪ تخفیف).
+- **ارسال:** سفارش‌های بالای ۵,۰۰۰,۰۰۰ تومان رایگان، در غیر این صورت ۲۵۰,۰۰۰ تومان.
+- **سئو:** `metadataBase`، Open Graph، `sitemap.xml`، `robots.txt`، manifest و JSON-LD محصولات.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## ساختار
 
-## Deploy on Vercel
+```
+src/
+  app/            صفحات و استایل‌ها (App Router)
+  components/
+    layout/       هدر، منوی موبایل، فوتر، داک پایین، جستجو
+    home/         هیرو، ویترین ۳۶۰، فیلتر ویترین، FAQ، کنترل اسلایدرها
+    product/      کارت محصول
+    shop/         فیلتر و گرید فروشگاه
+    cart/         سبد خرید و تسویه
+    account/      ورود و علاقه‌مندی
+    blog/         کارت و لیست مقالات
+    pdp/          جزئیات محصول
+    order/        پیگیری سفارش
+  data/           محصولات، دسته‌ها، مقالات، محتوای صفحه اصلی
+  lib/            قالب‌بندی قیمت، لینک‌ها، کاتالوگ
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## انتشار روی Vercel
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. پروژه را در یک ریپازیتوری GitHub قرار دهید.
+2. در [vercel.com](https://vercel.com) گزینه **Add New → Project** را بزنید و ریپو را انتخاب کنید.
+   تنظیمات build به‌صورت خودکار تشخیص داده می‌شود (`next build`).
+3. در بخش **Environment Variables** مقدار زیر را اضافه کنید:
+   ```
+   NEXT_PUBLIC_SITE_URL=https://your-domain.com
+   ```
+4. پس از اولین دیپلوی، در **Settings → Domains** دامنه را وصل کنید.
+
+یا با CLI:
+
+```bash
+npx vercel
+npx vercel --prod
+```
+
+## موارد نیازمند محتوای اختصاصی ELORA
+
+پیش از انتشار عمومی، این موارد باید با اطلاعات واقعی برند جایگزین شوند:
+
+- شماره تماس، آدرس شعبه و ساعات کاری (فعلاً اطلاعات سایت مرجع است).
+- لینک اینستاگرام/تلگرام/واتساپ (فعلاً `instagram.com/setigallery.ir`).
+- نام مدیریت فروشگاه.
+- تصاویر بنرها و صفحه درباره ما که ممکن است لوگو یا نام برند قبلی در خود داشته باشند.
+- متن‌های محصولات و مقالات در صورت نیاز به بازنویسی کامل.
+
+> تصاویر و متن‌های اولیه از سایت مرجع گرفته شده‌اند و صرفاً برای بازسازی طراحی استفاده می‌شوند؛ برای
+> انتشار تجاری باید با محتوای اختصاصی ELORA GALLERY جایگزین شوند.
