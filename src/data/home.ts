@@ -394,9 +394,7 @@ export const homeData = {
     ]
    }
   ],
-  "copyright": "© 2026 — تمامی حقوق مادی و معنوی این وب‌سایت متعلق به فروشگاه پوشاک زنانه ELORA GALLERY است. طراحی و توسعه توسط تیم پدهوشا",
-  "credit": "طراحی و توسعه توسط تیم پدهوشا",
-  "creditLink": "https://padhosha.ir",
+  "copyright": "© 2026 — تمامی حقوق مادی و معنوی این وب‌سایت متعلق به فروشگاه پوشاک زنانه ELORA GALLERY است.",
   "enamad": "https://trustseal.enamad.ir/logo.aspx?id=432434&Code=AsjdY0aF13PNuM0R8bqDoi2EKxvID0Jg"
  }
 } as const;

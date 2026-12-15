@@ -102,11 +102,6 @@ export default function SiteFooter() {
       <div className="st-footer-bottom">
         <div className="st-container st-footer-bottom-inner">
           <p>© 2026 — تمامی حقوق مادی و معنوی این وب‌سایت متعلق به فروشگاه پوشاک زنانه ELORA GALLERY است.</p>
-          <p className="st-agency-credit">
-            <a href={footer.creditLink} target="_blank" rel="noopener noreferrer">
-              {footer.credit}
-            </a>
-          </p>
         </div>
       </div>
     </footer>
