@@ -3,6 +3,16 @@
 بازسازی کامل و نقطه‌به‌نقطه‌ی تجربه فروشگاه [setigallery.ir](https://setigallery.ir) با برند
 **ELORA GALLERY**، ساخته‌شده با **Next.js 16 (App Router) + React 19 + TypeScript** و استایل‌های اصلی سایت.
 
+## وضعیت انتشار
+
+- **نسخه آنلاین:** https://elora-gallery.vercel.app
+- **مخزن GitHub:** https://github.com/hadinmt85/elora-gallery (Private)
+- **پروژه Vercel:** `hadi-portfolio/elora-gallery`
+
+> برای دیپلوی خودکار با هر push، در داشبورد Vercel از بخش **Settings → Git** مخزن GitHub را متصل کنید
+> (اپلیکیشن Vercel باید به ریپوی خصوصی `elora-gallery` دسترسی داشته باشد). تا آن زمان دیپلوی با
+> `npx vercel --prod` انجام می‌شود.
+
 ## اجرا
 
 ```bash
